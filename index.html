@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Estou em busca de uma vaga de emprego na minha cidade. Este curriculum contém todas as informações pessoais necessárias sobre mim, incluindo minhas experiências mais recentes.">
+    <meta name="keywords" content="cv, curriculum, alvaro">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Alvaro Alves CV">
+    <meta property="og:description" content="Alvaro Alves Curriculum">
+    <meta property="og:image" content="og_image.webp">
+    <meta property="og:url" content="./">
+    <link rel="icon" href="professional.ico" type="image/x-icon">
+    <title>Alvaro Alves CV</title>
+    <style>
+        body {
+            width: 700px; 
+            outline: 2px solid; 
+            padding: 80px 40px;
+            margin: auto;
+            font-family: sans-serif;
+        }
+
+        .header__title,
+        .skills__title, 
+        .education__title, 
+        .experiences__title, 
+        .footer__title
+         {
+            font-size: 0.8em;
+            color: #18b818;
+        }
+
+        .education__subtitle,
+        .experiences__subtitle {
+            color: dodgerblue;
+        }
+
+
+        .addr-info__list {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .footer__list {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .footer__list-item-link {
+            /* text-decoration: none; */
+            /* color: #0400ff; */
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <hr class="header__line">
+        <h1 class="header__main-title">Álvaro Alves</h1>
+        <h3 class="header__title">Desenvolvedor Frontend Junior</h3>
+    </header>
+
+    <main>
+        <section class="addr-info">
+            <ul class="addr-info__list">
+                <li class="addr-info__list-item">Rua Jatobá</li>
+                <li class="addr-info__list-item">São Paulo - SP</li>
+                <li class="addr-info__list-item">(11) 9 8765-4321</li>
+                <li class="addr-info__list-item">alvaroalves@meucv.com</li>
+            </ul>
+        </section>
+
+        <section class="skills">
+            <h3 class="skills__title">Habilidades</h3>
+            <p class="skills__title__text">
+                HTML, Javascript, CSS, React, Node.js, Git, Github, SQL, Bootstrap, Figma
+            </p>
+        </section>
+
+        <section class="education">
+            <h3 class="education__title">Educação</h3>
+            <h4 class="education__subtitle">Faculdade Estácio de Sá, São Paulo - Tecnólogo em Análise e desenvolvimento de sistemas</h4>
+            <p class="education__text">De 06/2018 a 12/2022</p>
+            <h4 class="education__subtitle" >Atividades:</h4>
+            <ul class="education__list">
+                <li class="education__list-item">Desenvolvimento de sistemas</li>
+                <li class="education__list-item">Projeção de redes de computadores</li>
+                <li class="education__list-item">Tecnicas de Cibersegurança</li>
+                <li class="education__list-item">Gerenciamento de Projetos</li>
+                <li class="education__list-item">Governança em TI</li>
+            </ul>
+        </section>
+
+        <section class="experiences">
+            <h3 class="experiences__title">Experiências</h3>
+            <article>
+                <h4 class="experiences__subtitle">
+                    Estágio em Desenvolvimento de Software - Empresa XYZ, São Paulo
+                </h4>
+                
+                <p class="experiences__text">De 01/2022 a 12/2022</p>
+                <ul class="experiences__list">
+                    <li class="experiences__list-item">Desenvolvimento de aplicações web utilizando React e Node.js</li>
+                    <li class="experiences__list-item">Colaboração em equipe ágil para entrega de projetos</li>
+                    <li class="experiences__list-item">Participação em reuniões de planejamento e revisão de código</li>
+                </ul>
+            </article>
+
+            <article>
+                <h4 class="experiences__subtitle">Estágio em Desenvolvimento de Sistemas - Empresa Soft, São Paulo</h4>
+                <p class="experiences__text">De 01/2021 a 12/2021</p>
+                <ul class="experiences__list">
+                    <li class="experiences__list-item">Suporte técnico a usuários internos</li>
+                    <li class="experiences__list-item">Desenvolvimento de scripts em Python para automação de tarefas</li>
+                    <li class="experiences__list-item">Participação em reuniões de equipe e treinamentos</li>
+                </ul>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <h3 class="footer__title">Na internet</h3>
+        <ul class="footer__list">
+            <li class="footer__list__item"><a class="footer__list-item-link" href="https://github.com/ALV1992">Alvaro Alves Github</a></li>
+            <li class="footer__list__item"><a class="footer__list-item-link" href="https://www.linkedin.com/in/alvaro-alves-30391b175/">Alvaro Alves LinkedIn</a></li>
+        </ul>
+    </footer>
+</body>
+</html>
